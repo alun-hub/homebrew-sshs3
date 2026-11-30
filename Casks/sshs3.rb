@@ -1,8 +1,8 @@
 # Homebrew cask for sshs3, published to the tap repository alun-hub/homebrew-sshs3 (Casks/sshs3.rb) by the
-# "Update Homebrew tap" job in .github/workflows/release.yml, which fills in 0.98.7 and 38fce2b41e872839834aa8b6995af9d4b60fe352c9b031eff3aa7e07ea598576.
+# "Update Homebrew tap" job in .github/workflows/release.yml, which fills in 0.98.8 and 512fc7397077eda5e033cf7bd48cf9095b8cdea1b757ac038a6a92088cce8079.
 cask "sshs3" do
-  version "0.98.7"
-  sha256 "38fce2b41e872839834aa8b6995af9d4b60fe352c9b031eff3aa7e07ea598576"
+  version "0.98.8"
+  sha256 "512fc7397077eda5e033cf7bd48cf9095b8cdea1b757ac038a6a92088cce8079"
 
   url "https://github.com/alun-hub/sshs3/releases/download/v#{version}/sshs3-#{version}-mac-arm64.zip"
   name "sshs3"
@@ -16,8 +16,9 @@ cask "sshs3" do
 
   # Only Apple silicon: age-plugin-yubikey, which the app bundles, has no Intel build for macOS.
   depends_on arch: :arm64
-  # Electron 45 needs macOS 12 or later.
-  depends_on macos: :monterey
+  # Electron 45 builds the app for macOS 13 or later. Team Vault needs 14: the bundled age-plugin-yubikey is built
+  # for that, but the rest of the app works on 13.
+  depends_on macos: :ventura
 
   app "sshs3.app"
 
