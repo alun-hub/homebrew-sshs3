@@ -1,8 +1,8 @@
 # Homebrew cask for sshs3, published to the tap repository alun-hub/homebrew-sshs3 (Casks/sshs3.rb) by the
-# "Update Homebrew tap" job in .github/workflows/release.yml, which fills in 0.98.18 and 9fc4da385a3c47e24157e946a7e3a53af739625db75e54a5f12bddbbefc012e2.
+# "Update Homebrew tap" job in .github/workflows/release.yml, which fills in 0.98.19 and 114173db20fbbc56378f86ab9764767e658566b306a87ef3a7913166151dbb07.
 cask "sshs3" do
-  version "0.98.18"
-  sha256 "9fc4da385a3c47e24157e946a7e3a53af739625db75e54a5f12bddbbefc012e2"
+  version "0.98.19"
+  sha256 "114173db20fbbc56378f86ab9764767e658566b306a87ef3a7913166151dbb07"
 
   url "https://github.com/alun-hub/sshs3/releases/download/v#{version}/sshs3-#{version}-mac-arm64.zip"
   name "sshs3"
